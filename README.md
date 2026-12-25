@@ -4,6 +4,8 @@
 
 <p align="center">一款打开浏览器就能玩的像素风圣诞贪吃蛇。<br>单文件、零依赖、离线可玩，电脑和手机都支持。</p>
 
+<p align="center"><a href="https://yangci0126.github.io/xmas-snake/"><strong>🎮 在线试玩：https://yangci0126.github.io/xmas-snake/</strong></a></p>
+
 <p align="center">
   <img src="preview.png" alt="雪球麋鹿 · 桌面端游戏截图" width="820">
 </p>
@@ -67,7 +69,8 @@ python -m http.server 8000
 
 ## 部署到 GitHub Pages
 
-仓库里已经准备好了 Pages 部署配置，两种方式任选一种。
+这个仓库本身已经通过 GitHub Actions 部署在 <https://yangci0126.github.io/xmas-snake/>。
+如果想把游戏发布到自己的仓库，仓库里已经准备好了 Pages 部署配置，两种方式任选一种。
 
 ### 方式 A：GitHub Actions（推荐，已带 workflow）
 
